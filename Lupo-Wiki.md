@@ -1,4 +1,5 @@
 Welcome to the lupo wiki!
+
 <img width="534" alt="image" src="https://user-images.githubusercontent.com/23622082/167902958-c2b31080-872e-48d8-aec7-df96590e1620.png">
 
 

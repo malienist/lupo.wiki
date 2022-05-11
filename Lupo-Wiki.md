@@ -1,4 +1,6 @@
 Welcome to the lupo wiki!
+<img width="534" alt="image" src="https://user-images.githubusercontent.com/23622082/167902958-c2b31080-872e-48d8-aec7-df96590e1620.png">
+
 
 # Download
 Download all the DLLs from this repo. You also need all the VC++ dependencies, the easiest way to do that is to install Visual Studio (Community version works) and select all the C++ components.

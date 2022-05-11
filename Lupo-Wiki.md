@@ -41,3 +41,15 @@ In order to use the tool, you need to start the WinDbg session and then attach t
 <img width="428" alt="image" src="https://user-images.githubusercontent.com/23622082/167764430-59ebd2eb-9e04-45c6-8917-24df33485bbe.png">
 
 5. The tool should now run and extract IOC based on the module selected. 
+
+# Results
+Once the module is running, the results will be displayed on the screen and also written to a file. 
+
+## On-Screen results:
+
+<img width="448" alt="image" src="https://user-images.githubusercontent.com/23622082/167765090-cf8f2d54-d464-4280-a06b-d505995c2822.png">
+
+## TXT File written to  disk:
+
+<img width="104" alt="image" src="https://user-images.githubusercontent.com/23622082/167765205-b00ad4ce-8c89-4721-8c08-25252de1dce6.png">
+

@@ -13,3 +13,12 @@ Path: C:\Program Files (x86)\Windows Kits\10\Debuggers\x86\winext\
 
 ### x64
 Path: C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\winext\
+
+That's it! You are ready to use the tool. 
+
+# Usage
+In order to use the tool, you need to start the WinDbg session and then attach the process you are planning to debug. Once that has been done, you can start using the tool by following these steps:
+
+1. Load the main extension into the debugger. 
+<img width="435" alt="image" src="https://user-images.githubusercontent.com/23622082/167758556-6294bd4d-560c-4d2b-b8b7-e350c7514b9b.png">
+

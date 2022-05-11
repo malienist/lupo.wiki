@@ -29,3 +29,15 @@ In order to use the tool, you need to start the WinDbg session and then attach t
 
 <img width="613" alt="image" src="https://user-images.githubusercontent.com/23622082/167758966-295e38d4-790f-46a2-82d9-7cfb808febfb.png">
 
+3. Click on the extension name to see all the available **modules**:
+
+<img width="725" alt="image" src="https://user-images.githubusercontent.com/23622082/167764123-deff994b-ed82-4aca-b863-ed103817142b.png">
+
+<img width="350" alt="image" src="https://user-images.githubusercontent.com/23622082/167764169-38cc4ee3-e215-46b6-b411-95b550efcc46.png">
+
+4. Run any of the modules as a commandline argument: 
+`!lupo.gnet`
+
+<img width="428" alt="image" src="https://user-images.githubusercontent.com/23622082/167764430-59ebd2eb-9e04-45c6-8917-24df33485bbe.png">
+
+5. The tool should now run and extract IOC based on the module selected. 

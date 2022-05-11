@@ -5,8 +5,8 @@ Download all the DLLs from this repo. You also need all the VC++ dependencies, t
 
 # Installation
 Once you have downloaded the DLLs, copy them over to the 'winext' folder of the debugger you are using (x86 or x64). 
-### Note:
-Make sure you download the correct DLL version, x86 is the one for 32-bit WinDbg and x64 is the one for 64-bit WinDbg. 
+
+`Note: Make sure you download the correct DLL version, x86 is the one for 32-bit WinDbg and x64 is the one for 64-bit WinDbg. `
 
 ### x86
 Path: C:\Program Files (x86)\Windows Kits\10\Debuggers\x86\winext\
@@ -51,5 +51,10 @@ Once the module is running, the results will be displayed on the screen and also
 
 ## TXT File written to  disk:
 
-<img width="104" alt="image" src="https://user-images.githubusercontent.com/23622082/167765205-b00ad4ce-8c89-4721-8c08-25252de1dce6.png">
+<img width="278" alt="image" src="https://user-images.githubusercontent.com/23622082/167785520-008a027b-1370-4ebc-8159-f295bfbca574.png">
+
+This txt file should have the same info as displayed on the screen. 
+
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/23622082/167785889-719bd9d8-f5a3-48eb-9394-8b637062f134.png">
+
 

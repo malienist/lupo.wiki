@@ -19,6 +19,9 @@ That's it! You are ready to use the tool.
 # Usage
 In order to use the tool, you need to start the WinDbg session and then attach the process you are planning to debug. Once that has been done, you can start using the tool by following these steps:
 
-1. Load the main extension into the debugger. 
+1. Load the main extension into the debugger by using this command in WinDbg:
+`.load lupo`
 <img width="435" alt="image" src="https://user-images.githubusercontent.com/23622082/167758556-6294bd4d-560c-4d2b-b8b7-e350c7514b9b.png">
+2. Check if the extension has loaded properly.
+<img width="613" alt="image" src="https://user-images.githubusercontent.com/23622082/167758966-295e38d4-790f-46a2-82d9-7cfb808febfb.png">
 
